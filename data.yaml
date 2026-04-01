@@ -1,0 +1,5 @@
+train: dataset2/bdd100k/bdd100k/images/10k/train
+val: dataset2\bdd100k\bdd100k\images\10k\val
+
+nc: 7
+names: ['car','bus','truck','person','rider','bike','motorcycle']

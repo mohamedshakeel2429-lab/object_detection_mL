@@ -1,0 +1,31 @@
+# 🔥 Dataset (DO NOT PUSH)
+Dataset/
+dataset2/
+
+# 🔥 Training outputs
+runs/
+
+# 🔥 Virtual environment
+env/
+venv/
+__pycache__/
+
+# 🔥 Model weights
+*.pt
+*.pth
+
+# 🔥 Logs
+*.log
+
+# 🔥 OS files
+.DS_Store
+Thumbs.db
+
+# 🔥 Python cache
+*.pyc
+*.pyo
+
+# 🔥 IDE files
+.vscode/
+.idea/
+.qoder/
